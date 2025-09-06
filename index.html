@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>xss </title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+      
+      background: url('https://i.postimg.cc/Dfbrxvx4/preview.gif') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .overlay-box {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0, 0, 0, 0.70);
+      color: white;
+      padding: 90px;
+      border-radius: 15px;
+      text-align: center;
+      width: 412px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    }
+
+    .overlay-box h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .overlay-box p {
+      font-family: 'Cairo', sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+  
+    .avatar {
+      width: 200px;
+      height: 200px;
+      border-radius: 10%;
+      display: block;
+      margin: 0 auto 15px;
+      border: 3px solid rgba(255, 255, 255, 0.8);
+    }
+
+    .discord-section {
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .discord-section img {
+      width: 30px;
+      height: 30px;
+    }
+
+    
+    .discord-section span {
+      font-size: 16px;
+      font-family: 'Poppins', sans-serif;
+      color: #7289DA;
+      font-weight: bold;
+    }
+
+    .visitor-counter {
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .visitor-counter span {
+      font-size: 14px;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay-box">
+    
+    <img src="https://i.postimg.cc/XvNjvkHS/78ef646261b97bda6f6cb778c6e37d1c.png" alt="الافتار" class="avatar">
+    <h2>Daha Family</h2>
+    <p>Our feet are firm and our hands are iron. Whoever makes a mistake will pay the price before he knows the reason for his fall.</p>
+
+    <div class="discord-section">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png" alt="Discord Logo">
+      <span>https://discord.gg/5kk6FGKx4H</span>
+    </div>
+
+    <div class="visitor-counter">
+      <img src="https://hitwebcounter.com/counter/counter.php?page=1234567&style=0006&nbdigits=5&type=page&initCount=0" alt="Visitor Counter">
+      <span></span>
+    </div>
+  </div>
+
+  <video autoplay loop style="display:none">
+    <source src="https://files.catbox.moe/pxuenw.mp3" type="audio/mpeg">
+  </video>
+
+</body>
+</html>
